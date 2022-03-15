@@ -55,5 +55,8 @@ Filezilla https://filezilla-project.org/ has a free FTP client that can be insta
 1. Determine the port of the FTP server
     * By default this is **2121**.
 1. In your FTP client, specify the `Host` and the `Port`. You do not need to specify a `Username` or `Password`
+1. After connecting, browse to the directory containing the files you wish to transfer on the local site. e.g. `C:\Program Files (x86)\Steam\steamapps\common`
+1. Browse to the directory you wish to transfer files to on the remote site. e.g. `/.steam/steam/steamapps/common`
+1. Click and drag from the local site to the remote site to send files to the Steam Deck.
 
-![Screenshot from 2022-03-15 19-26-29](https://user-images.githubusercontent.com/89469526/158488993-ea37037c-2540-4d5a-aea9-102f088e807a.png)
+![Screenshot from 2022-03-15 19-26-29](https://user-images.githubusercontent.com/89469526/158489729-fad13669-c282-475a-803d-047f31b25824.png)
