@@ -30,7 +30,7 @@ pip install pyftplib
 ## Starting an FTP server
 You need to have installed the FTP server using the instructions from the previous section. Then whenever you wish to start the FTP server, run the following instructions.
 
-**Starting the FTP server will allow anyone with network access to your device to read and write files to it. Only turn it on when you are using it!**
+**Starting the FTP server will allow anyone with network access to your device to read and write files to it. Only turn it on when you are on a secure network and when you are using it!**
 
 1. Enter Desktop Mode on the Steam Deck
 1. Open a terminal via `Applications` > `System` > `Konsole` or `Ctrl+Alt+T` on a keyboard
@@ -45,9 +45,9 @@ python -m pyftpdlib --write
 You can stop the server by using `Ctrl+C`, closing the terminal window, or by returning to gaming mode.
 
 ## Using an FTP client
-Now that the server is running, you can install an FTP client to your desktop machine to transfer and manage files from.
+Now that the server is running, you can install an FTP client on your desktop machine. The client will allow you to transfer and manage files from your desktop PC.
 
-Filezilla https://filezilla-project.org/ has a free FTP client that can be installed on both Windows and Linux. The following example uses Filezilla to perform file transfers.
+Filezilla https://filezilla-project.org/ has a free FTP client that can be installed on both Windows and Linux. The following example uses Filezilla to perform file transfers, but you may use any FTP client of your choosing.
 
 1. Determine the host address of the FTP server
     * The default hostname of the Steam Deck is **steamdeck**. In the terminal, if you see `(deck@steamdeck ~)$`, the portion after the `@` symbol is your hostname.
