@@ -65,3 +65,9 @@ The next section will describe how to add the game to your Steam Library so you 
 1. Close the `Properties` window and click on `Play` to test that the game works
 1. If that works, try it in gaming mode as well (don't forget to set a controller profile if you need one)
 
+Next can customize how your game looks in your library. Instructions on how to do this are [here](Setting-Custom-Art)
+
+![Screenshot](https://user-images.githubusercontent.com/89469526/158499566-1da9f789-ff25-4144-9743-e18b90c5d983.png)
+
+
+
