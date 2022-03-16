@@ -27,6 +27,7 @@ While I recommend `bottles` for Steam OS, it is not without its own bugs. Howeve
    1. Select the `Gaming` environment. I am not familiar enough explain the differences between the options but I'll stick with the default.
    1. Click on `Create` in the top right of the prompt.
    1. Click the `Close` button when finished.
+   1. Exit out of bottles
 
 1. Copy the application you wish to run to your bottle's C drive. By default your Bottle's filesystem will be installed to `/home/deck/.var/app/com.usebottles.bottles/<your bottle name>/drive_c`.
 
