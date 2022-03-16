@@ -63,6 +63,6 @@ The next section will describe how to add the game to your Steam Library so you 
 1. Rename the shortcut to the name of the game
 1. Copy the `-b` and `-e` flags and arguments to the end of the Launch Options
 1. Close the `Properties` window and click on `Play` to test that the game works
-1. If that works, try it in gaming mode as well
+1. If that works, try it in gaming mode as well (don't forget to set a controller profile if you need one)
 
 
