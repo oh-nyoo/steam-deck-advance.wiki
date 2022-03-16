@@ -1,4 +1,4 @@
-# Library Custom Art
+# Custom Library Art
 By default your non-steam games will have blank art. Just like the normal desktop version of Steam, you can use Steam in desktop mode to set custom art. You don't seem to be able to do this in gaming mode as of now.
 
 It's definitely worth checking out https://www.steamgriddb.com/ to see if you game already has art for it.
