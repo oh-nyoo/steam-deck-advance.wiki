@@ -31,7 +31,7 @@ While I recommend `bottles` for Steam OS, it is not without its own bugs. Howeve
 1. Copy the application you wish to run to your bottle's C drive. By default your Bottle's filesystem will be installed to `/home/deck/.var/app/com.usebottles.bottles/<your bottle name>/drive_c`.
 
 ## Copying files to your Bottle
-There are many ways to copy files in SteamOS, including the GUI or the command line. In my example I will use the command line.
+There are many ways to copy files in SteamOS, including the GUI, the command line or even [FTP](Network-File-Transfer). In my example I will use the command line.
 
 The game I am installing is called `WowowowKoroneBox v1.1.0_Windows` and my bottle is named `Test`.
 
@@ -64,5 +64,4 @@ The next section will describe how to add the game to your Steam Library so you 
 1. Copy the `-b` and `-e` flags and arguments to the end of the Launch Options
 1. Close the `Properties` window and click on `Play` to test that the game works
 1. If that works, try it in gaming mode as well (don't forget to set a controller profile if you need one)
-
 
