@@ -64,4 +64,3 @@ Running Barrier client requires strange sequence of commands. I am not sure why 
 1. You should now be able to mouse your cursor from your Desktop PC to your Steam Deck and type in the Steam Deck while your cursor is in the Steam Deck's screen.
 1. You may close the `Barrier` window server running on your Steam Deck by right-clicking (left trigger) it's icon in the tray and selecting Quit, or using `Ctrl+Q` to quit.
 
-https://user-images.githubusercontent.com/89469526/158715033-621fcd9e-6072-43bd-977e-ee89a4379083.mp4
