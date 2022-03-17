@@ -1,27 +1,45 @@
 # Running Non-Steam Games in Linux
-Whenever you run a non-native game through Steam, you are using Proton (which uses wine) to make it work. This is great for Steam games but it won't help you with any non-steam games you wish to run.
+Whenever you run a non-native game through Steam, you are using `Proton`, Valve's `Wine` wrapper, to make it work. This is great for Steam games but it won't help you with any non-steam games you wish to run.
 
-There are several alternative Wine wrappers that Linux users can use:
-* Lutris
+I have been able to use the following on the Steam Deck:
+* Wine
 * Bottles
-* Play on Linux
-* Wine (vanilla)
 
-Things are unfortunately a bit tricker on SteamOS. I have tried using both Lutris and the flatpak version of Wine, but neither seemed to work for me. Play on Linux is a bit older and I did not attempt to use it. For this guide I currently recommend using **Bottles**.
+Unfortunately, the flatpak version of Lutris currently has a bug that prevents it from working. Valve sent Lutris devs a Steam Deck so hopefully they get the flatpak version working soon.
+* There is a bugfix, but it has not been released yet: https://github.com/lutris/lutris/commit/072e72a4aefd91101b79dd05d8ce9f100a4b6b0c. If you are desperate for `Lutris`, you could try patching it yourself.
 
-I read news that Valve sent Lutris developers a Steam Deck to develop on and will be looking forward to trying out Lutris again in the future.
+# Using Wine to run Non-Steam Games in Steam OS
+
+1. Install the flatpak version of `Wine`
+    ```bash
+    flatpak install org.winehq.Wine
+    ```
+1. Allow Wine to access your game directory. Adjust the directory path according to your game.
+    ```
+    flatpak override --user --filesystem="/home/deck/Games/MyGame" org.winehq.Wine
+    ```
+1. Test running your game with Wine. Adjust the file path according to your game.
+    ```
+    flatpak run org.winehq.Wine "/home/deck/Games/MyGame/Game.exe"
+    ```
 
 # Using Bottles to run Non-Steam Games in Steam OS
-While I recommend `bottles` for Steam OS, it is not without its own bugs. However the bugs can be avoided enough to get things working. Follow the instructions closely to avoid encountering bugs.
+Running `Bottles` is a bit slower than just using `Wine`, but it provides many more features you could use that I won't get into here. It also has a GUI unlike `Wine`, so you can avoid using the terminal.
 
 1. Enter Desktop Mode on the Steam Deck
-1. Open a terminal via `Applications` > `System` > `Konsole` or `Ctrl+Alt+T` on a keyboard
-1. Install and run the `bottles` flatpak. The program will take a moment to start up.
+1. Open the Applications menu by clicking on the Steam Deck icon in the bottom left of your screen
+1. Select the `Discover` app
+1. Click on `Search and in the `Search...` input box, type **bottles**
+1. Click on the Download button to install.
+1. Open the Applications menu by clicking on the Steam Deck icon in the bottom left of your screen
+1. Start Bottles. It is categorized under `Utilities`
 
-    ```bash
-    flatpak install flathub com.usebottles.bottles
-    flatpak run com.usebottles.bottles
-    ```
+If you wish to use a terminal instead, you can run the following command:
+
+```bash
+flatpak install flathub com.usebottles.bottles
+flatpak run com.usebottles.bottles
+```
 1. Create a bottle by clicking the `+` in the top left of the window.
    1. Choose a name for your bottle. I recommend picking a shorter name without spaces or special characters.
    1. Select the `Gaming` environment. I am not familiar enough explain the differences between the options but I'll stick with the default.
@@ -53,7 +71,7 @@ If this starts your game, congratulations! You've got it working!
 
 The next section will describe how to add the game to your Steam Library so you can run it directly from Game mode.
 
-# Adding your Bottled Game to Steam
+## Adding your Bottled Game to Steam
 
 1. Click on the Steam icon in your taskbar and select `Library`
 1. Click on `ADD A GAME` in the bottom left of your Steam window.
@@ -65,10 +83,6 @@ The next section will describe how to add the game to your Steam Library so you 
 1. Copy the `-b` and `-e` flags and arguments to the end of the Launch Options
 1. Close the `Properties` window and click on `Play` to test that the game works
 1. If that works, try it in gaming mode as well (don't forget to set a controller profile if you need one)
-
-Next can customize how your game looks in your library. Instructions on how to do this are [here](Setting-Custom-Art)
-
-![Screenshot](https://user-images.githubusercontent.com/89469526/158499566-1da9f789-ff25-4144-9743-e18b90c5d983.png)
 
 
 
