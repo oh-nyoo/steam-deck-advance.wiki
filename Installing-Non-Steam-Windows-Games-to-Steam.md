@@ -43,7 +43,7 @@ Running `Bottles` is a bit slower than just using `Wine`, but it provides many m
 1. Enter Desktop Mode on the Steam Deck
 1. Open the Applications menu by clicking on the Steam Deck icon in the bottom left of your screen
 1. Select the `Discover` app
-1. Click on `Search and in the `Search...` input box, type **bottles**
+1. Click on `Search` and in the `Search...` input box, type **bottles**
 1. Click on the Download button to install.
 1. Open the Applications menu by clicking on the Steam Deck icon in the bottom left of your screen
 1. Start Bottles. It is categorized under `Utilities`
