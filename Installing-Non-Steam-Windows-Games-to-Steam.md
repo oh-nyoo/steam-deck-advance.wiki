@@ -22,6 +22,20 @@ Unfortunately, the flatpak version of Lutris currently has a bug that prevents i
     ```
     flatpak run org.winehq.Wine "/home/deck/Games/MyGame/Game.exe"
     ```
+## Adding your Wine Game to Steam
+
+1. Click on the Steam icon in your taskbar and select `Library`
+1. Click on `ADD A GAME` in the bottom left of your Steam window.
+1. Click on `Add a Non-Steam Game...`
+1. Wine will not be registered as a program to add. You can just select a different program like `Firefox` instead
+1. Click on `ADD SELECTED PROGRAMS`
+1. In your Library, find and right-click on `Firefox` and select `Properties`
+1. Rename the shortcut to the name of the game
+1. Change `TARGET` to **"/usr/bin/flatpak"**
+1. Change `START IN` to **"/usr/bin"**
+1. Change `LAUNCH OPTIONS` to **run org.winehq.Wine "/home/deck/Games/MyGame/Game.exe"** Adjust the file path according to your game.
+1. Close the `Properties` window and click on `Play` to test that the game works
+1. If that works, try it in gaming mode as well (don't forget to set a controller profile if you need one)
 
 # Using Bottles to run Non-Steam Games in Steam OS
 Running `Bottles` is a bit slower than just using `Wine`, but it provides many more features you could use that I won't get into here. It also has a GUI unlike `Wine`, so you can avoid using the terminal.
