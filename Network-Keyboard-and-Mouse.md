@@ -3,6 +3,8 @@ There are several programs that allow you to use your mouse and keyboard from yo
 
 When writing this guide, I was connecting the mouse and keyboard from a Linux desktop to the Steam Deck, so take it with a grain of salt when you use the Windows or MacOS versions of `barrier`.
 
+This only works in desktop mode. It will not work in gaming mode.
+
 # Installing Barrier on your Desktop PC
 
 Windows and MacOS installers can be downloaded here: https://github.com/debauchee/barrier/releases
@@ -55,15 +57,3 @@ The first time you open Barrier, you will enter a setup wizard.
 1. You should now be able to mouse over from your desktop PC to the Steam Deck!
 
 After you have configured Barrier and gotten it working once, you should now be able to just start the Barrier application on your desktop PC and the Steam Deck and it should connect automatically.
-
-# Starting Barrier in Desktop Mode Automatically
-If you wish, you can have Barrier run automatically whenever you enter desktop mode.
-
-1. Enter Desktop Mode on the Steam Deck
-1. Open the Applications menu by clicking on the Steam Deck icon in the bottom left of your screen
-1. Type `autostart` and hit the *Enter* key
-1. Find the `Add...` button on the panel on the bottom of the window
-1. Click on `Add application...`
-1. Select Barrier under the `Utilities` category. Click `OK`.
-
-You can either start Barrier automatically on your desktop PC as well, or execute it whenever you want to start the connection.
