@@ -13,10 +13,7 @@ On Linux you can install the flatpak version of `barrier` using your distro's fl
 flatpak install flathub com.github.debauchee.barrier
 ```
 
-# Using Barrier
-Barrier uses a server-client architecture where the mouse and keyboard are physically connected to the server transmitted over the network to the clients. Both the server and the client require some setup.
-
-## Configuring the Barrier Server on your Desktop PC
+# Configuring the Barrier Server on your Desktop PC
 Configuring Barrier server on the Desktop PC uses the same process you would use when connecting to normal devices.
 
 1. Start Barrier on your desktop PC
@@ -43,7 +40,7 @@ If you wish to use a terminal instead, you can run the following command:
 flatpak install flathub com.github.debauchee.barrier
 ```
 
-## Configuring the Barrier Client on your Steam Deck
+# Configuring the Barrier Client on your Steam Deck
 The first time you open Barrier, you will enter a setup wizard.
 
 1. Enter Desktop Mode on the Steam Deck
@@ -59,7 +56,7 @@ The first time you open Barrier, you will enter a setup wizard.
 
 After you have configured Barrier and gotten it working once, you should now be able to just start the Barrier application on your desktop PC and the Steam Deck and it should connect automatically.
 
-## Starting Barrier in Desktop Mode Automatically
+# Starting Barrier in Desktop Mode Automatically
 If you wish, you can have Barrier run automatically whenever you enter desktop mode.
 
 1. Enter Desktop Mode on the Steam Deck
