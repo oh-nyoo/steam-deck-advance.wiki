@@ -52,3 +52,7 @@ How you tune your Steam Deck will depend on your personal preferences and what i
 1. If your TDP limit is too high to your liking (battery consumption or fan noise) reduce image quality and restart
 
 At this point, you just need to test and make small adjustments to make the configuration to your liking. In my experience, reducing my TDP limit until my battery usage was below 14W (need to be unplugged to see this) significantly reduced my fan noise. This will depend on your Deck, fan model, airflow, ears, volume setting, and whether you are using headphones.
+
+# Additional tips
+1. While brightness is not really a performance setting, it may reduce the amount of heat produced, allowing you to increase TDP while keeping your fan speed low
+1. Manually clocking the GPU results in a more stable framerate for me than only setting the TDP, but you can try toggling the manual GPU clock after determining what TDP to use
