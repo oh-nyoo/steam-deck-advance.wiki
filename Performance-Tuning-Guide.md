@@ -44,10 +44,11 @@ How you tune your Steam Deck will depend on your personal preferences and what i
 
 ## Adjust Performance Settings
 1. If you are experiencing spikes on the frametime graph, lower image quality settings
-1. Reduce GPU Clock as much as possible until it creates spikes on the frametime graph
+1. Reduce GPU Clock as much as possible until your min frametime is <30
+1. Try increasing image quality as much as you can with your current GPU clock
 1. Enable the TDP limit and set it to the highest value
-1. Reduce TDP limit as much as possible until it creates spikes on the frametime graph
+1. Reduce TDP limit as much as possible until your min frametime is <30
     1. You can also compare your highest CPU Mhz to what you recorded earlier to determine if you are CPU limited
 1. If your TDP limit is too high to your liking (battery consumption or fan noise) reduce image quality and restart
 
-At this point, you just need to test and make small adjustments to make the configuration to your liking
+At this point, you just need to test and make small adjustments to make the configuration to your liking. In my experience, reducing my TDP limit until my battery usage was below 14W (need to be unplugged to see this) significantly reduced my fan noise. This will depend on your Deck, fan model, airflow, ears, volume setting, and whether you are using headphones.
