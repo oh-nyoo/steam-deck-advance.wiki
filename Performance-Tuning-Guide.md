@@ -42,7 +42,7 @@ How you tune your Steam Deck will depend on your personal preferences and what i
 1. In the performance menu, disable TDP limit and enable Manual GPU Clock Control
 1. Play the game and observe your maximum GPU usage % and the highest CPU MHz used.
 
-# Adjust Performance Settings
+## Adjust Performance Settings
 1. If you are experiencing spikes on the frametime graph, lower image quality settings
 1. Reduce GPU Clock as much as possible until it creates spikes on the frametime graph
 1. Enable the TDP limit and set it to the highest value
