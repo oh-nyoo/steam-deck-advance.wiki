@@ -29,7 +29,7 @@ Unlike Firefox where you modify the config, you must invoke Chromium with specif
     ```
 
 # MPV (Flatpak)
-MPV is a video player, not a browser. However you can use it to play youtube videos as well.
+MPV is a video player, not a browser. However you can use it to play youtube videos as well. This is the best way to watch videos while using the least amount of resources.
 
 1. Install `mpv` using the `Discover` store
 1. Create a file named `mpv.conf` in the `/home/deck/.var/app/io.mpv.Mpv/config/mpv/` directory
