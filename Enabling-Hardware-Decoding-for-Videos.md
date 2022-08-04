@@ -9,5 +9,3 @@ As of Steam OS 3.3, all installations should have been migrated to the Flatpak v
 1.  In your address bar, type `about:config` to access the configuration page.
 1. Search for the preference `gfx.webrender.all` and set it to `true`
 1. Search for the preference `media.ffmpeg.vaapi.enabled` and set it to `true`
-1. Install https://addons.mozilla.org/en-US/firefox/addon/enhanced-h264ify/
-    * This extension will block videos encoded with VP8/VP9/AV1, which are not supported by VA-API. If you have issues with a video, try disabling this extension.
